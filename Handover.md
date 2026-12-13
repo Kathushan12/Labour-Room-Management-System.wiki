@@ -5,21 +5,21 @@ maintainer need to do next. Draft until the hospital names its contacts.
 
 ## 1. What is delivered
 
-| Item                                      | Where                                                           |
-| ----------------------------------------- | --------------------------------------------------------------- |
-| Source code                               | GitHub repository (`main` branch and release tags)              |
-| Installation and deployment guide         | [Installation and Deployment](Installation-and-Deployment)                                 |
-| Operations runbook                        | [Operations Runbook](Operations-Runbook)                                      |
-| Downtime (paper) procedure                | [Downtime Procedure](Downtime-Procedure)                           |
-| User guide (nurse, doctor, administrator) | `USER_GUIDE.md`                                                 |
-| Quick reference cards                     | [Quick Reference Cards](Quick-Reference-Cards)                              |
-| Training plan                             | [Training Plan](Training-Plan)                                |
-| Architecture and developer guide          | [Architecture and Developer Guide](Architecture-and-Developer-Guide)                                 |
-| API reference                             | `API_REFERENCE.md`                                              |
+| Item                                      | Where                                                                  |
+| ----------------------------------------- | ---------------------------------------------------------------------- |
+| Source code                               | GitHub repository (`main` branch and release tags)                     |
+| Installation and deployment guide         | [Installation and Deployment](Installation-and-Deployment)             |
+| Operations runbook                        | [Operations Runbook](Operations-Runbook)                               |
+| Downtime (paper) procedure                | [Downtime Procedure](Downtime-Procedure)                               |
+| User guide (nurse, doctor, administrator) | `USER_GUIDE.md`                                                        |
+| Quick reference cards                     | [Quick Reference Cards](Quick-Reference-Cards)                         |
+| Training plan                             | [Training Plan](Training-Plan)                                         |
+| Architecture and developer guide          | [Architecture and Developer Guide](Architecture-and-Developer-Guide)   |
+| API reference                             | `API_REFERENCE.md`                                                     |
 | Test report and traceability matrix       | [Test Report](Test-Report), [Traceability Matrix](Traceability-Matrix) |
-| Hazard log (draft)                        | [Hazard Log](Hazard-Log)                                   |
-| Privacy and security summary              | [Privacy and Security](Privacy-and-Security)                             |
-| Release notes                             | [Release Notes](Release-Notes)                                |
+| Hazard log (draft)                        | [Hazard Log](Hazard-Log)                                               |
+| Privacy and security summary              | [Privacy and Security](Privacy-and-Security)                           |
+| Release notes                             | [Release Notes](Release-Notes)                                         |
 
 ## 2. Access to transfer
 
